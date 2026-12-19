@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Simon A. Carlyle",
+      "hasCanvas": false,
+      "bodyTextLen": 2604,
+      "bodyTextHash": "dd2a21b3a4adf40ffbc2e5b8a95a15fc33ab90da4964789eff640e8bef53050d",
+      "bodyTextPrefix": "S. Carlyle About Education Experience Skills Projects PORTFOLIO ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Simon A. Carlyle",
+      "hasCanvas": false,
+      "bodyTextLen": 2604,
+      "bodyTextHash": "dd2a21b3a4adf40ffbc2e5b8a95a15fc33ab90da4964789eff640e8bef53050d",
+      "bodyTextPrefix": "S. Carlyle About Education Experience Skills Projects PORTFOLIO ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
